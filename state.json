@@ -8,16 +8,6 @@
   },
   "fixtures": [
     {
-      "id": "2506304",
-      "home": "Real Madrid",
-      "away": "Deportivo Alav\u00e9s",
-      "league": "Spanish La Liga",
-      "kickoff": "2026-11-28T20:00:00+00:00",
-      "followed": [
-        "Real Madrid"
-      ]
-    },
-    {
       "id": "2494112",
       "home": "Arsenal",
       "away": "Manchester City",
@@ -27,9 +17,19 @@
         "Manchester City",
         "Arsenal"
       ]
+    },
+    {
+      "id": "2506397",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "Spanish La Liga",
+      "kickoff": "2026-12-02T18:00:00+00:00",
+      "followed": [
+        "Real Madrid"
+      ]
     }
   ],
-  "fixtures_at": "2026-11-28T20:36:50.844934+00:00",
+  "fixtures_at": "2026-11-29T09:26:37.332178+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",

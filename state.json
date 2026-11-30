@@ -8,17 +8,6 @@
   },
   "fixtures": [
     {
-      "id": "2494112",
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "league": "English Premier League",
-      "kickoff": "2026-11-29T16:30:00+00:00",
-      "followed": [
-        "Manchester City",
-        "Arsenal"
-      ]
-    },
-    {
       "id": "2506397",
       "home": "Real Sociedad",
       "away": "Real Madrid",
@@ -27,9 +16,29 @@
       "followed": [
         "Real Madrid"
       ]
+    },
+    {
+      "id": "2494125",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "English Premier League",
+      "kickoff": "2026-12-02T19:30:00+00:00",
+      "followed": [
+        "Manchester City"
+      ]
+    },
+    {
+      "id": "2494126",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "English Premier League",
+      "kickoff": "2026-12-02T20:15:00+00:00",
+      "followed": [
+        "Arsenal"
+      ]
     }
   ],
-  "fixtures_at": "2026-11-29T18:06:18.065057+00:00",
+  "fixtures_at": "2026-11-30T08:02:03.087219+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",

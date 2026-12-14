@@ -8,26 +8,6 @@
   },
   "fixtures": [
     {
-      "id": "2494142",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "league": "English Premier League",
-      "kickoff": "2026-12-13T14:00:00+00:00",
-      "followed": [
-        "Arsenal"
-      ]
-    },
-    {
-      "id": "2506324",
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "league": "Spanish La Liga",
-      "kickoff": "2026-12-13T20:00:00+00:00",
-      "followed": [
-        "Real Madrid"
-      ]
-    },
-    {
       "id": "2625268",
       "home": "Manchester City",
       "away": "Bradford City",
@@ -36,9 +16,29 @@
       "followed": [
         "Manchester City"
       ]
+    },
+    {
+      "id": "2646276",
+      "home": "Real \u00c1vila",
+      "away": "Real Madrid",
+      "league": "Copa del Rey",
+      "kickoff": "2026-12-17T20:00:00+00:00",
+      "followed": [
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "2494152",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "league": "English Premier League",
+      "kickoff": "2026-12-20T16:30:00+00:00",
+      "followed": [
+        "Arsenal"
+      ]
     }
   ],
-  "fixtures_at": "2026-12-13T13:52:55.147460+00:00",
+  "fixtures_at": "2026-12-14T04:50:03.282065+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",

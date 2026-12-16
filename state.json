@@ -8,16 +8,6 @@
   },
   "fixtures": [
     {
-      "id": "2625268",
-      "home": "Manchester City",
-      "away": "Bradford City",
-      "league": "EFL Cup",
-      "kickoff": "2026-12-15T20:00:00+00:00",
-      "followed": [
-        "Manchester City"
-      ]
-    },
-    {
       "id": "2646276",
       "home": "Real \u00c1vila",
       "away": "Real Madrid",
@@ -25,6 +15,16 @@
       "kickoff": "2026-12-17T20:00:00+00:00",
       "followed": [
         "Real Madrid"
+      ]
+    },
+    {
+      "id": "2494154",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "English Premier League",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "followed": [
+        "Manchester City"
       ]
     },
     {
@@ -38,7 +38,7 @@
       ]
     }
   ],
-  "fixtures_at": "2026-12-15T15:47:18.196085+00:00",
+  "fixtures_at": "2026-12-16T07:30:51.765877+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",

@@ -8,16 +8,6 @@
   },
   "fixtures": [
     {
-      "id": "2494173",
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "English Premier League",
-      "kickoff": "2026-12-29T20:15:00+00:00",
-      "followed": [
-        "Manchester City"
-      ]
-    },
-    {
       "id": "2494172",
       "home": "Fulham",
       "away": "Arsenal",
@@ -36,9 +26,19 @@
       "followed": [
         "Real Madrid"
       ]
+    },
+    {
+      "id": "2494184",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "league": "English Premier League",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "followed": [
+        "Manchester City"
+      ]
     }
   ],
-  "fixtures_at": "2026-12-29T20:29:54.115073+00:00",
+  "fixtures_at": "2026-12-30T08:36:22.312425+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",

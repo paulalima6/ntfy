@@ -8,11 +8,11 @@
   },
   "fixtures": [
     {
-      "id": "2494172",
-      "home": "Fulham",
-      "away": "Arsenal",
+      "id": "2494182",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
       "league": "English Premier League",
-      "kickoff": "2026-12-30T19:30:00+00:00",
+      "kickoff": "2027-01-02T15:00:00+00:00",
       "followed": [
         "Arsenal"
       ]
@@ -38,7 +38,7 @@
       ]
     }
   ],
-  "fixtures_at": "2026-12-30T16:30:06.991809+00:00",
+  "fixtures_at": "2026-12-31T02:55:11.058420+00:00",
   "sent": [
     "2494051:31",
     "2594543:60",
